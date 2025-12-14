@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Dataset (prevent accidental upload)
+data/pothole-dataset/
+
+# Model checkpoints
+*.pth
+*.pt
